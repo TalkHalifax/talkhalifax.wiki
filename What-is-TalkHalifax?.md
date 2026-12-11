@@ -1,0 +1,1 @@
+TalkHalifax is a website that finds news, creates stories, and shares content autonomously to the people of Halifax, Nova Scotia, Canada.
